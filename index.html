@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entrega do Pacote — Nutrifitness</title>
+  <style>
+    :root {
+      --bg: #f6f8f5;
+      --card: #ffffff;
+      --primary: #1f6f4a;
+      --primary-hover: #17573a;
+      --text: #1e2923;
+      --muted: #5a6b62;
+      --border: #e2e8e4;
+      --accent-bg: #eef7f2;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      line-height: 1.5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 24px;
+      box-shadow: 0 12px 30px rgba(20, 45, 32, 0.06);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 24px;
+    }
+
+    .items-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    .items-box h2 {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .items-box ul {
+      list-style: none;
+    }
+
+    .items-box li {
+      padding: 6px 0;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .items-box li::before {
+      content: "✓";
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    .btn-access {
+      display: block;
+      width: 100%;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+      padding: 16px 20px;
+      border-radius: 12px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn-access:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-access:active {
+      transform: scale(0.99);
+    }
+
+    .tip {
+      margin-top: 20px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">NUTRIFITNESS • ACESSO LIBERADO</span>
+    <h1>Seu material já está pronto!</h1>
+    <p class="subtitle">
+      Clique no botão abaixo para abrir a pasta no Google Drive e baixar seus arquivos no celular ou computador.
+    </p>
+
+    <div class="items-box">
+      <h2>O que você está recebendo:</h2>
+      <ul>
+        <li>Kit de Receitas Fit com 11 E-books (285 receitas)</li>
+        <li>Guia Alimentar completo (planejamento de 3 meses)</li>
+      </ul>
+    </div>
+
+    <a
+      class="btn-access"
+      href="https://drive.google.com/drive/folders/1JiLh_k12y8i9VR-fROVW-Dn3F_OxjWnt?usp=drive_link"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Acessar meus materiais no Drive
+    </a>
+
+    <p class="tip">
+      Dica: você pode visualizar online ou baixar os PDFs para ler quando quiser.
+    </p>
+
+    <div class="footer">
+      Dúvidas para abrir? Fale com a equipe da Nutrifitness pelo WhatsApp.
+    </div>
+  </main>
+</body>
+</html>
